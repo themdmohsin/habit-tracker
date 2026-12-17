@@ -32,3 +32,8 @@ Listens on port `8080` by default; override with the `PORT` env variable.
 Open `http://localhost:8080/` (single file `src/main/resources/static/index.html`, vanilla JS, no build step). Add habits, tick "Done today", delete, and see the serving pod in the footer.
 
 Jenkins automatic CI trigger verification.
+
+## Repository references
+
+- [pom.xml](pom.xml)
+- [Jenkinsfile](Jenkinsfile)
